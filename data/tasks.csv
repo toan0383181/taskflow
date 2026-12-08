@@ -1,0 +1,12 @@
+id,type,title,description,priority,deadline,status,tags,steps
+T001,SIMPLE,Ôn tập IO,Đọc lại bài Buổi 21,HIGH,12/12/2026,TODO,java;io,
+T002,CHECKLIST,"Mini project, phần 1",Thiết kế hệ thống,HIGH,10/12/2026,IN_PROGRESS,project,[x] Vẽ UML; [ ] Code model
+T003,SIMPLE,Nộp bài tập Git,Push 8 commit lên repo,MEDIUM,10/12/2026,DONE,git,
+T004,SIMPLE,Viết Unit Test,Tối thiểu 10 test JUnit 5,HIGH,09/12/2026,IN_PROGRESS,test;junit,
+T005,CHECKLIST,Hoàn thiện README,Bổ sung sơ đồ và mục AI,MEDIUM,10/12/2026,TODO,docs,[x] Viết cách chạy; [ ] Chèn ảnh UML; [ ] Quay video
+T006,SIMPLE,Refactor Clean Code,Kiểm tra hàm dưới 30 dòng,LOW,11/12/2026,TODO,clean-code,
+T007,SIMPLE,Ôn tập Collection,Xem lại ArrayList và HashMap,MEDIUM,15/12/2026,DONE,java;collection,
+T008,CHECKLIST,Cài thuật toán tìm kiếm,Binary và Linear search,HIGH,08/12/2026,DONE,algo,[x] Binary; [x] Linear
+T009,SIMPLE,Sửa lỗi font tiếng Việt,Đảm bảo dùng UTF-8,HIGH,07/12/2026,DONE,io;bug,
+T010,SIMPLE,Chuẩn bị bảo vệ code,Đọc lại toàn bộ dự án,MEDIUM,10/12/2026,TODO,review,
+T011,SIMPLE,haha,ko có gì,LOW,21/03/2027,TODO,ok,
